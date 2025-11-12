@@ -1,5 +1,3 @@
-# Instructions manual (encrypting) - v1.1.0
-
 Here's a step-by-step manual to encrypt a file with GoFileEncoder (version 1.1.0)
 
 If you have an older version, or just don't have GoFileEncoder, you should get or update GoFileEncoder; get the latest release [here](https://github.com/eliotttak/GoFileEncoder/releases/tag/v1.1.0).
